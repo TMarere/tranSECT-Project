@@ -1,0 +1,259 @@
+
+/* Training Hub */
+.th-body {
+    background-image: url("./pages/Images/coastal.jpg.webp");
+}
+
+.th-back-btn {
+    float: left;
+    text-align: center;
+    border-color: blue;
+    color: blue;
+    width: 100px;
+    border-style: outset;
+    border-width: 10px;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 28px;
+}
+
+
+.th-title {
+    font-size: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(255, 0, 0);
+    text-align: center;
+    margin-bottom: 60px;
+    padding-right: 100px;
+}
+   
+
+#readings-dropdown,#videos-dropdown,#links-dropdown,#manuals-dropdown {
+    position: relative;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    border-color: blue;
+    color: blue;
+    width: 200px;
+    margin-bottom: 30px;
+    border-style: outset;
+    border-width: 10px;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 28px;
+    border-radius: 8px;
+    box-shadow: 0px 10px 10px rgba(75, 75, 182, 0.315);
+    
+}   
+   
+.content-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 20px;
+
+}
+
+.dropdown-items{
+   position: relative;
+   
+}
+
+.drop-item{
+ font-size: larger;
+ align-items: center;
+
+ 
+}
+.dropdown-menu {
+  animation: fadeIn 0.4s ease-in-out;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1;}
+}
+
+/* Login Page */
+
+body {
+    background-image: url("./pages/Images/coastal.jpg.webp");
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+h1 {
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    text-align: center;
+    margin-bottom: 60px;
+    margin-top: 20px;
+    font-weight:bolder;
+    letter-spacing: 1px;
+    text-decoration: underline;
+    
+}
+
+.container {
+    margin-top: 150px;
+}
+
+
+.form-container {
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    border: 2px solid #007BFF;
+    border-radius: 8px;
+    background-color: white;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.heading-2-login {
+    color: black;
+    font-size: 40px;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid black;
+    border-radius: 4px;
+    border-width: 3px;
+    border-color: blue;
+    font-size: 25px;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    color: white;
+    background-color: blue;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+.toggle-text {
+    cursor: pointer;
+    color: black;
+    margin-top: 10px;
+    text-decoration: underline;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+
+
+/* Data Visualization Page */
+
+.dataTitle {
+    position: relative;
+    font-size: 400%;
+    color: black;
+    padding-top: 50px;
+    bottom: 50px;
+}
+
+.image1 {
+    position: relative;
+    right: 500px;
+    bottom: 10px;
+}
+
+.data1 {
+    border-style: solid;
+    border-color: blue;
+    color: black;
+    margin-left: 450px;
+    margin-right: 100px;
+    padding: 20px;
+    position: relative;
+    bottom: 240px;
+}
+
+.image2 {
+    position: relative;
+    left: 500px;
+    bottom: 165px;
+}
+
+.data2 {
+    border-style: solid;
+    border-color: blue;
+    color: black;
+    margin-right: 450px;
+    margin-left: 100px;
+    padding: 20px;
+    position: relative;
+    bottom: 390px;
+}
+
+.dv-button {
+    text-align: center;
+    border-color: blue;
+    color: blue;
+    width: 150px;
+    border-style: outset;
+    border-width: 10px;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 28px;
+    border-radius: 2px;
+
+}    
+
+/* Dashboard/Home Page */
+
+.dashBoard {
+    height: 620px;
+    background-image: url("./pages/Images/coastal.jpg.webp");
+    
+}
+
+.db-title {
+    font-size: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: Black;
+    text-align: center;
+}
+
+.db-button {
+    position: relative;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    border-color: blue;
+    color: blue;
+    width: 200px;
+    margin-bottom: 30px;
+    border-style: outset;
+    border-width: 10px;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 28px;
+    border-radius: 6px;
+    
+}
+
+
+/*Bottom page items*/
+.footer {
+    margin-top: 50px;
+    align-content: center;
+}
+
+.escom-logo {
+    margin-left: 30px;
+}
+
+
